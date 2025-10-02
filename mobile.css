@@ -1,0 +1,12 @@
+@supports(padding: max(0px)) {
+  body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right);
+         padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+}
+@media (max-width: 480px){
+  header h1, .hero-title{ font-size: 1.5rem !important; line-height: 1.2 !important; }
+  #ai-sidebar{ display:none !important; }
+  #kpi-section .grid{ grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 12px !important; }
+  #quick-actions .grid{ grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 12px !important; }
+  #module-hub .grid{ grid-template-columns: 1fr !important; gap: 12px !important; }
+  main{ padding-left: 1rem !important; padding-right: 1rem !important; }
+}
